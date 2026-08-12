@@ -1,0 +1,24 @@
+{
+  "alerts": [
+    {
+      "id": "ALT-001",
+      "timestamp": "2026-08-11T12:00:00-04:00",
+      "severity": "high",
+      "source": "firewall",
+      "title": "Repeated failed login attempts",
+      "description": "Multiple failed login attempts were detected from one IP address.",
+      "source_ip": "192.0.2.10",
+      "status": "open"
+    },
+    {
+      "id": "ALT-002",
+      "timestamp": "2026-08-11T12:15:00-04:00",
+      "severity": "medium",
+      "source": "endpoint",
+      "title": "Suspicious PowerShell execution",
+      "description": "An encoded PowerShell command was detected on a workstation.",
+      "hostname": "WORKSTATION-01",
+      "status": "investigating"
+    }
+  ]
+}
